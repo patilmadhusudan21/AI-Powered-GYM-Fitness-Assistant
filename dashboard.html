@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Welcome {{ username }}</h2>
+
+<div class="row mt-4">
+    
+    <div class="col-md-3">
+        <div class="card bg-primary text-black p-3">
+            <h5>Total Sessions</h5>
+            <h2>{{ total }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-black p-3">
+            <h5>Current Weight</h5>
+            <h2>{{ weight if weight else "Not Set" }} kg</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-secondary text-black p-3">
+            <h5>Current Height</h5>
+            <h2>{{ height if height else "Not Set" }} cm</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-black p-3">
+            <h5>Average Reps</h5>
+            <h2>{{ avg }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark p-3">
+            <h5>Best Session</h5>
+            <h2>{{ best }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-info text-dark p-3">
+            <h5>Performance Score</h5>
+            <h2>{{ score }}%</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="mt-5">
+    {{ graph|safe }}
+</div>
+
+{% endblock %}

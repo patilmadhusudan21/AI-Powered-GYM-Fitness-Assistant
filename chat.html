@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>AI Fitness Coach</h2>
+
+<div class="chat-box bg-black p-3 rounded mb-3" id="chatBox">
+</div>
+
+<div class="input-group">
+    <input type="text" id="userInput" class="form-control" placeholder="Ask something...">
+    <button class="btn btn-success" onclick="sendMessage()">Send</button>
+</div>
+
+{% endblock %}

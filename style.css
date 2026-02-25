@@ -1,0 +1,77 @@
+/* Background */
+.premium-bg {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.premium-nav {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-btn {
+    padding: 6px 14px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.nav-btn:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.logout {
+    background: rgba(255,0,0,0.2);
+}
+
+/* Cards */
+.dashboard-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+.dashboard-card h5 {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.dashboard-card h2 {
+    font-size: 28px;
+    margin-top: 8px;
+}
+
+/* Progress bar */
+.progress {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.progress-bar {
+    font-weight: bold;
+}
+
+/* Section cards */
+.section-card {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>AI Fitness Intelligence Panel</h2>
+
+<div class="row mt-4 g-4">
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-primary text-white">
+            <h5>Performance Score</h5>
+            <h2>{{ intelligence.performance_score if intelligence else 0 }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-success text-white">
+            <h5>Health Score</h5>
+            <h2>{{ intelligence.health_score if intelligence else 0 }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-danger text-white">
+            <h5>Engagement Score</h5>
+            <h2>{{ engagement }}%</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-info text-white">
+            <h5>BMI</h5>
+            <h2>{{ intelligence.bmi if intelligence else 0 }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-primary text-white p-4">
+            <h4>Weekly AI Report</h4>
+            <pre>{{ weekly_report }}</pre>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-warning text-dark">
+            <h5>Workout Streak</h5>
+            <h2>{{ streak if streak else 0 }} Days</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card bg-dark text-white">
+            <h5>Goal Progress</h5>
+            <div class="progress mt-2">
+                <div class="progress-bar bg-success"
+                     role="progressbar"
+                     {% set safe_progress = progress if progress else 0 %}
+                     {{ progress if progress else 0 }}%
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% if diet %}
+<div class="card mt-5 bg-secondary text-white p-4">
+    <h4>AI Nutrition Recommendation</h4>
+    <p><strong>BMI:</strong> {{ diet.bmi }}</p>
+    <p><strong>Daily Calories:</strong> {{ diet.calories }}</p>
+    <p><strong>Protein Target:</strong> {{ diet.protein }} g</p>
+    <p><strong>Advice:</strong> {{ diet.recommendation }}</p>
+</div>
+{% endif %}
+
+<div class="card mt-4 bg-dark text-white p-4">
+    <h4>AI Summary</h4>
+    <p>
+        Your system is analyzing performance and health data.
+        Stay consistent and increase intensity gradually.
+    </p>
+</div>
+
+{% endblock %}
